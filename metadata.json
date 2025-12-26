@@ -1,0 +1,7 @@
+{
+  "name": "DriveAdmin - Private Car Rental Manager",
+  "description": "A high-density, mobile-first administrative tool for managing a private car rental fleet, including vehicle tracking, booking scheduling, and maintenance logging.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
